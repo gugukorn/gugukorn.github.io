@@ -127,8 +127,7 @@
               <li>PostgreSQL / MyBatis</li>
             </ul>
             <div class="career-links">
-              <a class="text-link small" href="https://github.com/gugukorn/HNIX-Simple-ChatBot" target="_blank" rel="noopener noreferrer">HN SmartHome ChatBot GitHub <span aria-hidden="true">↗</span>
-                <span class="sr-only"> (새 탭)</span>
+              <a class="text-link small" href="#smarthome-project">기기 제어 챗봇 프로젝트 보기 <span aria-hidden="true">↓</span>
               </a>
             </div>
           </div>
@@ -139,7 +138,7 @@
           <div>
             <h2 id="projects-title">프로젝트</h2>
           </div>
-          <a class="text-link small" href="#project-archive">기타 프로젝트 4개 <span aria-hidden="true">↓</span>
+          <a class="text-link small" href="#project-archive">기타 프로젝트 5개 <span aria-hidden="true">↓</span>
           </a>
         </div>
         <article class="featured-project" id="hwalro">
@@ -329,6 +328,36 @@
         <div class="archive" id="project-archive">
           <div class="archive-heading">
             <h3>기타 프로젝트</h3>
+          </div>
+          <div class="archive-row" id="smarthome-project">
+            <details>
+              <summary>
+                <span class="archive-title">HN SmartHome ChatBot 2.0</span>
+                <span class="archive-description">HNIX 인턴 · 자연어 기반 기기 제어 챗봇</span>
+                <span class="detail-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="archive-detail">
+                <p>정해진 명령어를 몰라도 스마트 기기를 제어할 수 있도록 자연어 요청과 기존 기기 제어 API를 연결한 프로젝트입니다.</p>
+                <dl class="project-facts">
+                  <div>
+                    <dt>담당 범위</dt>
+                    <dd>챗봇 기획·설계·개발, 외부 API 연동, 사용자 인증, 대화 이력·응답 저장</dd>
+                  </div>
+                  <div>
+                    <dt>구현 구조</dt>
+                    <dd>API 기능·사용 맥락을 사용자 발화와 함께 ETRI AI에 전달해 API를 선택하고, Spring Boot에서 기존 제어 API를 호출</dd>
+                  </div>
+                </dl>
+                <p>요청 의미를 해석하는 부분과 기기를 움직이는 부분을 나눴습니다. 채팅 요청으로 실제 스마트 전구가 켜지는 것을 확인했습니다.</p>
+                <ul class="tags" aria-label="사용 기술">
+                  <li>Java / Spring Boot</li>
+                  <li>Vue / Vuetify</li>
+                  <li>WebClient / MyBatis</li>
+                  <li>PostgreSQL</li>
+                </ul>
+              </div>
+            </details>
+            <a class="archive-source" href="https://github.com/gugukorn/HNIX-Simple-ChatBot" target="_blank" rel="noopener noreferrer" aria-label="HN SmartHome ChatBot GitHub (새 탭)">GitHub ↗</a>
           </div>
           <div class="archive-row" id="jupedsim">
             <details>
