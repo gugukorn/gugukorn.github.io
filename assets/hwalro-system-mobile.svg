@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="480" viewBox="0 0 280 480" fill="none">
+  <title>Hwalro 서비스와 시뮬레이션 엔진</title>
+  <desc>Java·Spring Boot 서비스가 독립 Python 프로세스의 JuPedSim 엔진을 실행하고 JSON 결과를 받는 구조입니다.</desc>
+  <g stroke="#82a18f" stroke-width="1.2">
+    <rect x="16" y="12" width="248" height="170" rx="3"/>
+    <rect x="16" y="298" width="248" height="170" rx="3"/>
+    <path d="M16 57h248M16 343h248"/>
+    <path d="M90 182v116m-6-8 6 8 6-8M190 298V182m-6 8 6-8 6 8"/>
+  </g>
+  <g font-family="Arial, 'Malgun Gothic', sans-serif" fill="#dfebdf">
+    <text x="36" y="42" font-size="20">웹 서비스</text>
+    <text x="36" y="99" font-size="28" font-weight="600">Hwalro</text>
+    <text x="36" y="328" font-size="20">시뮬레이션</text>
+    <text x="36" y="385" font-size="28" font-weight="600">JuPedSim</text>
+  </g>
+  <g font-family="Arial, 'Malgun Gothic', sans-serif" fill="#c5d9cb" font-size="20">
+    <text x="36" y="133">Java · Spring Boot</text>
+    <text x="36" y="163">MyBatis · MySQL</text>
+    <text x="36" y="419">Python 프로세스</text>
+    <text x="36" y="449">C++ 엔진 수정</text>
+    <text x="75" y="247" text-anchor="end" font-size="18">실행</text>
+    <text x="205" y="234" font-size="18">JSON</text>
+    <text x="205" y="258" font-size="18">결과</text>
+  </g>
+</svg>
