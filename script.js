@@ -1,13 +1,7 @@
 "use strict";
 
 // Content and navigation work without JavaScript. These are optional conveniences.
-const printButtons = document.querySelectorAll("[data-print]");
-printButtons.forEach((button) => {
-  button.hidden = false;
-  button.addEventListener("click", () => window.print());
-});
-
-// Include collapsed project records in print, then preserve the reader's open state.
+// Include collapsed project records when the page itself is printed, then preserve the open state.
 let detailsBeforePrint = null;
 window.addEventListener("beforeprint", () => {
   if (detailsBeforePrint !== null) return;
