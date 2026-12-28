@@ -1,13 +1,7 @@
 "use strict";
 
 // Content and navigation work without JavaScript. These are optional conveniences.
-const printButtons = document.querySelectorAll("[data-print]");
-printButtons.forEach((button) => {
-  button.hidden = false;
-  button.addEventListener("click", () => window.print());
-});
-
-// Include collapsed project records in print, then preserve the reader's open state.
+// Include collapsed project records when the page itself is printed, then preserve the open state.
 let detailsBeforePrint = null;
 window.addEventListener("beforeprint", () => {
   if (detailsBeforePrint !== null) return;
@@ -37,10 +31,9 @@ if (copyButton && navigator.clipboard?.writeText && window.isSecureContext) {
     clearTimeout(statusTimeout);
     try {
       await navigator.clipboard.writeText("ljw5953@gmail.com");
-      copyStatus.textContent = "이메일 주소를 복사했습니다.";
+      copyStatus.textContent = "이메일 주소 복사 완료";
     } catch {
-      copyStatus.textContent =
-        "복사하지 못했습니다. 위 이메일 주소를 직접 선택해 주세요.";
+      copyStatus.textContent = "복사 실패. 위 이메일 주소 직접 선택.";
     }
     statusTimeout = setTimeout(() => {
       copyStatus.textContent = "";
@@ -56,11 +49,18 @@ function openLinkedRecord(hash = window.location.hash) {
   } catch {
     return;
   }
+  if (!id) return;
   const target = document.getElementById(id);
-  const details = target?.matches("details")
-    ? target
-    : target?.querySelector("details");
-  if (details && target.classList.contains("archive-row")) details.open = true;
+  if (!target) return;
+  for (let node = target; node; node = node.parentElement) {
+    if (node.tagName === "DETAILS") node.open = true;
+  }
+  if (target.classList.contains("archive-row")) {
+    const details = target.querySelector(":scope > details");
+    if (details) details.open = true;
+  } else if (target.matches("details")) {
+    target.open = true;
+  }
 }
 openLinkedRecord();
 window.addEventListener("hashchange", () => openLinkedRecord());

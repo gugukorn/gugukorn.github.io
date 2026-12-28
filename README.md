@@ -16,10 +16,16 @@
 ## 경력기술서
 
 - 공개 PDF: `assets/documents/jaewoo-lee-career.pdf`
-- 경력 제목 옆과 연락처 영역에서 새 탭으로 열 수 있습니다.
-- PDF를 갱신할 때는 같은 파일명을 사용하고, 두 곳의 쪽수 표시를 함께 확인합니다.
-- 사이트 전체를 출력하는 `페이지 인쇄` 기능은 첨부 경력기술서와 별개입니다.
+- 소개 영역, 경력 제목 옆, 연락처 영역에서 새 탭으로 열 수 있습니다.
+- PDF를 갱신할 때는 같은 파일명을 사용하고, 세 곳의 쪽수 표시를 함께 확인합니다.
 - PDF는 `.gitattributes`에서 바이너리 파일로 관리합니다.
+
+## 포트폴리오 PDF
+
+- 공개 PDF: `assets/documents/jaewoo-lee-portfolio.pdf`
+- 경력 섹션과 연락처 영역의 `포트폴리오 PDF 다운로드`로 내려받습니다. 첨부 경력기술서 PDF와는 별개의 문서입니다.
+- 내용을 수정한 뒤 `npm ci`와 `npm run build:pdf`를 실행하면 현재 페이지 내용으로 PDF를 다시 만듭니다. Chrome이 설치되어 있거나 `CHROME_PATH`가 지정되어 있어야 합니다.
+- 배포 브랜치에 `index.html`, `styles.css`, 프로젝트 이미지 등이 push되면 GitHub Actions(`.github/workflows/portfolio-pdf.yml`)가 PDF를 다시 만들고, 바뀐 경우에만 PDF를 커밋합니다.
 
 ## 배포
 
