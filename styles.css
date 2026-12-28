@@ -1,8 +1,8 @@
 /* Hallmark · shape: editorial field notes · genre: editorial · theme: custom · redesign: full · job: hire · idea: "A developer's record of work, shown through real product screens." · vibe: "quiet paper, real screens, bold type"
- * paper: oklch(97% 0.008 105) · accent: oklch(42% 0.06 152) · display: Pretendard Variable · body: Pretendard Variable · hero: name and broad role beside portrait and quick facts · nav: wordmark left, five section links right · footer: one line, copyright and back to top · imagery: real project screenshots and portrait · signature: evidence-first project rows with a real screen beside the copy
+ * paper: oklch(97% 0.008 105) · accent: oklch(42% 0.06 152) · display: Pretendard Variable · body: Pretendard Variable · hero: name and broad role beside portrait · nav: wordmark left, five section links right · footer: one line, copyright and back to top · imagery: real project screenshots and portrait · signature: evidence-first project rows with a real screen beside the copy
  * axes: paper/display/accent · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: evidence caveats are dense, so they sit inside opened details while the top line keeps only the measured result and its limit */
-/* Hallmark · reworded "이재우 개발자" to "이재우 업무 시스템과 백엔드, 데이터베이스를 다룹니다" · the hero head states the broad role in a sentence with the name */
+/* Hallmark · reworded "이재우 개발자" to "이재우, 업무 시스템과 백엔드, 데이터베이스를 다루는 개발자" · the hero head states the broad role in a sentence with the name */
 /* Hallmark · reworded "성우하이텍 it개발팀" to "성우하이텍" · the team and role moved to a second line so the heading carries only the company name */
 /* Hallmark · reworded "hnix 융합기술연구소" to "hnix" · the institute and internship now sit on their own line under the company heading */
 /* Hallmark · dropped "#activities", "#awards" · the top navigation has five compact links and both anchor ids remain in the background section for shared links */
@@ -471,46 +471,6 @@ details:not([open]) > :not(summary) {
   background: var(--paper-tint);
 }
 
-.hero-facts {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-top: var(--space-8);
-  border-top: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line);
-}
-
-.hero-fact {
-  display: grid;
-  align-content: start;
-  gap: var(--space-1);
-  padding: var(--space-4) var(--space-6) var(--space-4) 0;
-}
-
-.hero-fact dt {
-  color: var(--muted);
-  font-size: var(--text-sm);
-  font-weight: 600;
-  line-height: 1.45;
-}
-
-.hero-fact dd {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-}
-
-.hero-fact strong {
-  color: var(--ink);
-  font-size: var(--text-base);
-  font-weight: 700;
-  line-height: 1.45;
-}
-
-.hero-fact dd span {
-  color: var(--muted);
-  font-size: var(--text-sm);
-  line-height: 1.5;
-}
 
 /* Section frame */
 .section {
@@ -1459,17 +1419,6 @@ details:not([open]) > :not(summary) {
     row-gap: var(--space-8);
   }
 
-  .hero-facts {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hero-fact {
-    padding: var(--space-4) 0;
-  }
-
-  .hero-fact + .hero-fact {
-    border-top: 1px solid var(--line);
-  }
 
   .project-record {
     grid-template-columns: minmax(0, 1fr);
@@ -1715,9 +1664,16 @@ details:not([open]) > :not(summary) {
     margin: 14mm 14mm 18mm;
   }
 
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
   html,
   body {
-    background: var(--paper);
+    background: transparent;
     color: var(--ink);
   }
 
@@ -1797,27 +1753,6 @@ details:not([open]) > :not(summary) {
     line-height: 1.55;
   }
 
-  .hero-facts {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin-top: var(--space-4);
-  }
-
-  .hero-fact {
-    padding: var(--space-3) var(--space-4) var(--space-3) 0;
-  }
-
-  .hero-fact + .hero-fact {
-    border-top: 0;
-  }
-
-  .hero-fact dt,
-  .hero-fact dd span {
-    font-size: 8.5pt;
-  }
-
-  .hero-fact strong {
-    font-size: 9.5pt;
-  }
 
   .section,
   .experience-section,
@@ -1832,11 +1767,15 @@ details:not([open]) > :not(summary) {
     padding-top: var(--space-8);
   }
 
-  #projects,
-  #skills,
-  #background {
+  #projects {
     break-before: page;
     page-break-before: always;
+  }
+
+  #skills,
+  .background-grid {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .section-heading {
@@ -2005,7 +1944,6 @@ details:not([open]) > :not(summary) {
   .project-facts,
   .project-evidence {
     padding: var(--space-4);
-    background: var(--paper);
     break-inside: avoid;
     page-break-inside: avoid;
   }
@@ -2083,7 +2021,6 @@ details:not([open]) > :not(summary) {
     object-fit: contain;
     object-position: top left;
     border-color: var(--line);
-    background: var(--paper);
   }
 
   .archive-detail {
@@ -2122,7 +2059,6 @@ details:not([open]) > :not(summary) {
   .skills-panel {
     padding: var(--space-5);
     border-color: var(--line);
-    background: var(--paper);
     break-inside: avoid;
     page-break-inside: avoid;
   }
@@ -2214,7 +2150,6 @@ details:not([open]) > :not(summary) {
   .credentials-column {
     padding: var(--space-5);
     border-color: var(--line);
-    background: var(--paper);
     break-inside: avoid;
     page-break-inside: avoid;
   }
@@ -2265,7 +2200,6 @@ details:not([open]) > :not(summary) {
     gap: var(--space-3);
     padding: var(--space-6);
     border: 1px solid var(--line-strong);
-    background: var(--paper);
     color: var(--ink);
     break-inside: avoid;
     page-break-inside: avoid;

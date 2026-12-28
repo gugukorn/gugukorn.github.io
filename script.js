@@ -31,10 +31,9 @@ if (copyButton && navigator.clipboard?.writeText && window.isSecureContext) {
     clearTimeout(statusTimeout);
     try {
       await navigator.clipboard.writeText("ljw5953@gmail.com");
-      copyStatus.textContent = "이메일 주소를 복사했습니다.";
+      copyStatus.textContent = "이메일 주소 복사 완료";
     } catch {
-      copyStatus.textContent =
-        "복사하지 못했습니다. 위 이메일 주소를 직접 선택해 주세요.";
+      copyStatus.textContent = "복사 실패. 위 이메일 주소 직접 선택.";
     }
     statusTimeout = setTimeout(() => {
       copyStatus.textContent = "";
