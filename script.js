@@ -56,11 +56,18 @@ function openLinkedRecord(hash = window.location.hash) {
   } catch {
     return;
   }
+  if (!id) return;
   const target = document.getElementById(id);
-  const details = target?.matches("details")
-    ? target
-    : target?.querySelector("details");
-  if (details && target.classList.contains("archive-row")) details.open = true;
+  if (!target) return;
+  for (let node = target; node; node = node.parentElement) {
+    if (node.tagName === "DETAILS") node.open = true;
+  }
+  if (target.classList.contains("archive-row")) {
+    const details = target.querySelector(":scope > details");
+    if (details) details.open = true;
+  } else if (target.matches("details")) {
+    target.open = true;
+  }
 }
 openLinkedRecord();
 window.addEventListener("hashchange", () => openLinkedRecord());

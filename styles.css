@@ -88,6 +88,8 @@ img {
 section,
 article[id],
 div[id],
+p[id],
+li[id],
 h3[id] {
   scroll-margin-top: 24px;
 }
@@ -483,6 +485,50 @@ h2 {
 .project-facts dd {
   line-height: 1.8;
 }
+.project-evidence {
+  margin-block: 18px;
+  padding: 14px 16px 13px;
+  border-left: 2px solid var(--green);
+  border-radius: 2px;
+  background: var(--green-light);
+}
+.evidence-heading {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05px;
+}
+.evidence-list {
+  display: grid;
+  gap: 5px;
+  margin: 9px 0 8px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.evidence-list > div {
+  display: grid;
+  grid-template-columns: 136px minmax(0, 1fr);
+  gap: 8px;
+}
+.evidence-list dt {
+  color: var(--muted);
+}
+.evidence-list dd {
+  color: var(--ink);
+}
+.evidence-list strong {
+  color: var(--green);
+  font-weight: 650;
+}
+.evidence-note {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.75;
+}
+.evidence-note code {
+  color: var(--ink);
+  font: 11px var(--mono);
+}
 .tags {
   list-style: none;
   display: flex;
@@ -593,6 +639,15 @@ h2 {
   font-weight: 600;
   margin-bottom: 13px;
 }
+.work-entry .bullet-list {
+  margin: 14px 0 15px;
+  gap: 8px;
+  line-height: 1.75;
+}
+.work-entry .bullet-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
 .work-entry .tags {
   margin-top: auto;
 }
@@ -699,6 +754,13 @@ summary:hover .detail-toggle {
 }
 .archive-detail p + p {
   margin-top: 10px;
+}
+.archive-detail strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.archive-detail .project-links {
+  margin-top: 14px;
 }
 .archive-detail .tags {
   margin-top: 15px;
@@ -1454,6 +1516,10 @@ summary:hover .detail-toggle {
   .archive-detail {
     padding-right: 5px;
     font-size: 14px;
+  }
+  .evidence-list > div {
+    grid-template-columns: 1fr;
+    gap: 1px;
   }
   .detail-toggle {
     right: 6px;
