@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" fill="none">
+  <title>Hwalro 서비스와 시뮬레이션 엔진</title>
+  <desc>Java·Spring Boot 서비스가 독립 Python 프로세스의 JuPedSim 엔진을 실행하고 JSON 결과를 받는 구조입니다.</desc>
+  <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#638373" opacity=".28"/></pattern></defs>
+  <rect width="560" height="300" fill="url(#grid)"/>
+  <g stroke="#82a18f" stroke-width="1.2">
+    <rect x="20" y="45" width="205" height="210" rx="3"/>
+    <rect x="335" y="45" width="205" height="210" rx="3"/>
+    <path d="M20 91h205M335 91h205"/>
+    <path d="M225 142h110m-7-5 7 5-7 5M335 211H225m7-5-7 5 7 5"/>
+  </g>
+  <g font-family="Arial, 'Malgun Gothic', sans-serif" fill="#dfebdf">
+    <text x="40" y="75" font-size="18">웹 서비스</text>
+    <text x="355" y="75" font-size="18">시뮬레이션</text>
+    <text x="40" y="137" font-size="27" font-weight="600">Hwalro</text>
+    <text x="355" y="137" font-size="27" font-weight="600">JuPedSim</text>
+  </g>
+  <g font-family="Arial, 'Malgun Gothic', sans-serif" fill="#c5d9cb" font-size="19">
+    <text x="40" y="177">Java · Spring Boot</text>
+    <text x="40" y="211">MyBatis · MySQL</text>
+    <text x="355" y="177">Python 프로세스</text>
+    <text x="355" y="211">C++ 엔진 수정</text>
+    <text x="280" y="129" text-anchor="middle" font-size="17">실행</text>
+    <text x="280" y="241" text-anchor="middle" font-size="17">JSON 결과</text>
+  </g>
+</svg>
