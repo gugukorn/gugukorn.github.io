@@ -3,8 +3,7 @@ name: Build portfolio PDF
 on:
   push:
     branches:
-      - codex/recruiter-portfolio
-      - codex/portfolio-refresh
+      - main
     paths:
       - "index.html"
       - "styles.css"

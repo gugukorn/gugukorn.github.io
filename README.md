@@ -27,11 +27,11 @@
 - 내용을 수정한 뒤 `npm ci`와 `npm run build:pdf`를 실행하면 현재 페이지 내용으로 PDF를 다시 만듭니다. Chrome이 설치되어 있거나 `CHROME_PATH`가 지정되어 있어야 합니다.
 - 배포 브랜치에 `index.html`, `styles.css`, 프로젝트 이미지 등이 push되면 GitHub Actions(`.github/workflows/portfolio-pdf.yml`)가 PDF를 다시 만들고, 바뀐 경우에만 PDF를 커밋합니다.
 
-경력 / 개인·팀 프로젝트 / 자격증 / 교육사항을 하나의 페이지에서 확인할 수 있도록 구성했으며, **HTML, CSS, JavaScript**를 기반으로 제작했습니다.
+## 배포
 
 - 저장소: [gugukorn/gugukorn.github.io](https://github.com/gugukorn/gugukorn.github.io)
 - 배포 주소: [gugukorn.github.io](https://gugukorn.github.io/)
-- 기본 브랜치: `codex/recruiter-portfolio`
-- GitHub Pages: **Deploy from a branch → codex/recruiter-portfolio → / (root)**
+- 기본 브랜치: `main`
+- GitHub Pages: **Deploy from a branch → main → / (root)**
 
-`codex/recruiter-portfolio` 브랜치에 push하면 GitHub Pages가 사이트를 빌드하고 배포합니다. 진행 상태는 저장소의 Actions에서 확인할 수 있습니다.
+`main` 브랜치에 push하면 GitHub Pages가 사이트를 빌드하고 배포합니다. 진행 상태는 저장소의 Actions에서 확인할 수 있습니다.
